@@ -1,0 +1,14 @@
+{
+    "version": "0.2",
+    "ignorePaths": [
+        "dist/**",
+        "build/**",
+        "node_modules/**",
+        "*.min.js",
+        "main.js"
+    ],
+    "maxDuplicateProblems": 5,
+    "minWordLength": 4,
+    "allowCompoundWords": true,
+    "language": "en"
+}
